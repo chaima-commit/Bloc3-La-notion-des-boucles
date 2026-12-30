@@ -1,7 +1,7 @@
-compteur = 1
-Somme = 0
+jour = 1
+Sommedargent = 0
 N = int(input("Donner N: "))
-while compteur <= N:
-    Somme += compteur
-    compteur += 1
-print( Somme)
+while jour <= N:
+    Sommedargent += jour
+    jour += 1
+print(Sommedargent)
